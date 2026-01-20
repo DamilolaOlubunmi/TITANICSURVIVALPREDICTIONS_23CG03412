@@ -100,7 +100,7 @@ Survived ✅ or Did Not Survive ❌
 ## Deployment
 The app is deployed on Render.com:
 
-Live URL: https://your-app-name.onrender.com
+Live URL: https://titanicsurvivalpredictions-olubunmi.onrender.com/
 
 ## Author
 **Name:** Olubunmi Damilola

@@ -1,0 +1,76 @@
+/* ====== GLOBAL STYLES ====== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 0;
+}
+
+/* ====== CENTER CONTAINER ====== */
+.container {
+    width: 450px;
+    margin: 60px auto;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* ====== TITLE ====== */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* ====== FORM ELEMENTS ====== */
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: 12px;
+    color: #333;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 18px;
+    border-radius: 6px;
+    border: none;
+    background-color: #2c7be5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1a6fd3;
+}
+
+/* ====== RESULT ====== */
+.result {
+    text-align: center;
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 16px;
+    color: #fff;
+}
+
+.result.success {
+    background-color: #28a745;
+}
+
+.result.fail {
+    background-color: #dc3545;
+}
